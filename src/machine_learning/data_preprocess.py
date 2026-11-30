@@ -22,7 +22,7 @@ DEFAULT_OUTPUT_DIR = PROJECT_DIR / "data/normalized"
 input_dir = DEFAULT_OUTPUT_DIR
 output_dir = PROJECT_DIR / "data/ml"
 
-HORIZON = 14          # how many days ahead we predict
+HORIZON = 3          # how many days ahead we predict
 TRAIN_SHARE = 0.7    # first 70% of the dates are for training
 MIN_DAYS = 500       # drop coins with a shortr data history
 
@@ -262,6 +262,11 @@ def plot_auc(results, path):
 # Run everything
 if __name__ == "__main__":
     returns, extra = load_crypto()
+
+    if True: # phase c
+        returns = returns.drop(columns=["crypto__POL28321-USD"])
+        returns = returns.drop(columns=["crypto__USDT", "crypto__USDC"])
+        extra = {k: v[returns.columns] for k, v in extra.items()}
 
     # real data
     data = make_dataset(returns, extra)

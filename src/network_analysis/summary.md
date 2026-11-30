@@ -45,4 +45,4 @@
 * **Crypto vs. Traditional Equities:** While the S&P 500 exhibits smooth, long-term upward growth, Bitcoin displays sharp volatility that tightly correlates with spikes in network density—demonstrating that major crypto rallies coincide with broad systemic market coupling.
 
 
-* **Predictive Structural Foundation:** Topology metrics (such as density and modularity shifts) offer robust macro-indicators of market stress, serving as an ideal feature store for future Machine Learning and Graph Neural Network (GNN) integration.
+* **Predictive Structural Foundation:** Topology metrics (such as density and modularity shifts) offer macro-indicators of market stress, serving as an ideal feature store for future Machine Learning and Graph Neural Network (GNN) integration.

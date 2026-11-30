@@ -219,3 +219,94 @@ Process finished with exit code 0
 
 lets try to use horizon of 14 days
 
+"/Users/orenhadri/Documents/לימודים תואר שני/project_finance_analysis/finance_markets_analysis/.venv/bin/python" /Users/orenhadri/Documents/לימודים תואר שני/project_finance_analysis/finance_markets_analysis/src/machine_learning/data_preprocess.py 
+16 coins: ['crypto__BTC', 'crypto__ETH', 'crypto__SOL', 'crypto__BNB', 'crypto__XRP', 'crypto__ADA', 'crypto__DOGE', 'crypto__DOT', 'crypto__AVAX', 'crypto__POL28321-USD', 'crypto__LTC', 'crypto__LINK', 'crypto__ATOM', 'crypto__UNI7083-USD', 'crypto__USDT', 'crypto__USDC']
+Dataset: (22261, 13) 2022-10-30 00:00:00 to 2026-09-14 00:00:00
+coin
+crypto__ADA             1416
+crypto__ATOM            1416
+crypto__AVAX            1416
+crypto__BNB             1416
+crypto__BTC             1416
+crypto__DOGE            1416
+crypto__DOT             1416
+crypto__ETH             1416
+crypto__LINK            1416
+crypto__LTC             1416
+crypto__POL28321-USD    1021
+crypto__SOL             1416
+crypto__UNI7083-USD     1416
+crypto__USDC            1416
+crypto__USDT            1416
+crypto__XRP             1416
+dtype: int64
+REAL data, all features
+train rows: 15237, test rows: 6800
+
+Trend (up or down in the next 14 days). Share of up days in test: 0.444
+                 model  accuracy     f1    auc
+baseline (most common)    0.5556 0.0000 0.5000
+              logistic    0.4960 0.4115 0.4967
+         random_forest    0.5206 0.4827 0.5386
+               xgboost    0.5312 0.4608 0.5467
+
+Volatility (std of daily returns in the next 14 days)
+                        model     mae    rmse
+baseline (last volatility_7d) 0.01388 0.02111
+                        ridge 0.01091 0.01509
+                random_forest 0.01084 0.01550
+                      xgboost 0.01016 0.01444
+REAL data, return features only
+train rows: 15237, test rows: 6800
+
+Trend (up or down in the next 14 days). Share of up days in test: 0.444
+                 model  accuracy     f1    auc
+baseline (most common)    0.5556 0.0000 0.5000
+              logistic    0.4976 0.3909 0.5089
+         random_forest    0.5066 0.4590 0.5157
+               xgboost    0.5303 0.4840 0.5423
+
+Volatility (std of daily returns in the next 14 days)
+                        model     mae    rmse
+baseline (last volatility_7d) 0.01388 0.02111
+                        ridge 0.01124 0.01529
+                random_forest 0.01056 0.01498
+                      xgboost 0.01010 0.01440
+Regimes (KMeans, 2 clusters)
+Share of turbulent days in test: 0.440
+Average regime length: 21.1 days
+Agreement with the simple volatility rule: 0.841
+SYNTHETIC: pure noise (no signal)
+train rows: 15632, test rows: 6816
+
+Trend (up or down in the next 14 days). Share of up days in test: 0.528
+                 model  accuracy     f1    auc
+baseline (most common)    0.5277 0.6909 0.5000
+              logistic    0.5072 0.5470 0.4972
+         random_forest    0.4944 0.5095 0.4944
+               xgboost    0.4962 0.5188 0.4958
+
+Volatility (std of daily returns in the next 14 days)
+                        model     mae    rmse
+baseline (last volatility_7d) 0.00946 0.01280
+                        ridge 0.00678 0.00867
+                random_forest 0.00635 0.00843
+                      xgboost 0.00616 0.00816
+SYNTHETIC: noise + simulated trend
+train rows: 15632, test rows: 6816
+
+Trend (up or down in the next 14 days). Share of up days in test: 0.528
+                 model  accuracy     f1    auc
+baseline (most common)    0.5276 0.6907 0.5000
+              logistic    0.6249 0.6498 0.6521
+         random_forest    0.5904 0.6133 0.6215
+               xgboost    0.6256 0.6489 0.6593
+
+Volatility (std of daily returns in the next 14 days)
+                        model     mae    rmse
+baseline (last volatility_7d) 0.00949 0.01283
+                        ridge 0.00677 0.00866
+                random_forest 0.00629 0.00837
+                      xgboost 0.00615 0.00816
+
+Process finished with exit code 0
