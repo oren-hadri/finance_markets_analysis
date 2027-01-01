@@ -1,0 +1,5 @@
+data,method,mean_pairwise_correlation,effective_dimension
+daily_returns,pearson,0.6500057475323461,2.118088629542709
+daily_returns,spearman,0.6700559475703789,2.019283374050715
+volatility_7d,pearson,0.5837347705578477,2.5029294632461907
+volatility_7d,spearman,0.6047757416523554,2.3761946750632736

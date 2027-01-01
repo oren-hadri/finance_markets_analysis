@@ -8,3 +8,5 @@
 
 # Recorded market data
 /data/
+__pycache__/
+*.pyc

@@ -1,0 +1,6 @@
+Training observations: 1015
+Dates: 2022-10-07 to 2025-07-17
+Coins: BTC, ETH, SOL, BNB, XRP, ADA, DOGE, DOT, AVAX, LTC, LINK, ATOM, UNI7083
+Common complete observations; no imputation.
+Rolling windows require complete calendar days for every pair.
+Stablecoins are included; interpret their correlations separately.
