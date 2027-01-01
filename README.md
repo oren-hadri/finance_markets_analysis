@@ -7,6 +7,8 @@
 | Predicting cryptocurrency direction and volatility | [PDF](crypto-forecasting.pdf) | [PowerPoint](crypto-forecasting.pptx) |
 | Correlation networks in crypto and traditional finance | [PDF](market-networks.pdf) | [PowerPoint](market-networks.pptx) |
 
+[Forecasting code](src/machine_learning/data_preprocess.py) · [Network construction](src/network_analysis/generate_graph_data.py) · [Saved results](src/machine_learning/results/simulation_a.md) · [Figure generation](scripts/generate_report_figures.py)
+
 **Can a model beat a volatility benchmark even when there is no change in underlying volatility to predict?** In my 14-day experiment, XGBoost reduced forecast error by **27.2% on cryptocurrency returns** and **34.9% on pure noise**. The control exposed a weakness in how I was evaluating the forecast.
 
 ![XGBoost error reduction relative to trailing seven-day volatility](src/machine_learning/results/figures/04_volatility_controls.png)
